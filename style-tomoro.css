@@ -1,0 +1,14 @@
+.parent{
+    background-color: white;
+}
+
+.parent nav{
+    border-bottom: 1px solid rgb(184, 184, 184);
+    padding: 15px;
+    justify-content: right;
+}
+
+.parent nav .logo{
+    background-image: url(https://www.tomoro-coffee.id/img/icon7.2a9d4c28.png);
+    width: 20px;
+}
